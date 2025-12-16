@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Biodata Layout</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+            background-color: #fdf6f9;
+        }
+        .container {
+            width: 100%;
+            max-width: 900px;
+        }
+        .box {
+            border: 2px solid #d8bfd8;
+            padding: 20px;
+            text-align: center;
+            box-sizing: border-box;
+            border-radius: 0;
+            margin: 0;
+            background-color: #ffeefa;
+            font-weight: bold;
+            color: #5f4b6e;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+        }
+        .row {
+            display: flex;
+            width: 100%;
+        }
+        #biodata {
+            width: 100%;
+            background-color: #fde2e4;
+            height: 80px; /* dibuat lebih ramping */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        #foto-profil {
+            width: 50%;
+            background-color: #e2f0cb;
+            height: 240px;
+        }
+        #deskripsi {
+            width: 50%;
+            background-color: #cde8f5;
+            height: 240px;
+        }
+        #ig { background-color: #fff1c9; }
+        #hobi { background-color: #e8dff5; }
+        #games { background-color: #ffe5d9; }
+
+        #biodata { width: 100%; }
+        #foto-profil { width: 33.3%; }
+        #deskripsi { width: 66.7%; }
+        #ig, #hobi, #games { width: 33.3%; }
+    </style>
+</head>
+<body>
+    <div class="container box" style="padding:10px;">
+
+        <div id="biodata" class="box">CAROLINE'S BIODATA</div>
+
+        <div class="row">
+            <div id="foto-profil" class="box">
+    <img src="https://drive.google.com/uc?export=view&id=1AUnGm5e2_VwUhdikG_lcJmX5wb434QnD" alt="PROFILE PICTURE" style="width:100%; height:auto; border-radius:10px;">
+</div>
+
+            <div id="deskripsi" class="box">SHORT DESCRIPTION<br><p style="font-weight:normal; font-size:14px;">Hai haii kenalin namaku Caroline. Aku biasanya dipanggil alin. Aku adalah anak ke 2 dari 2 bersaudara. Aku bersekolah di SMAK Santo Stanislaus. Dan pada jenjang kelas 11 dan 12 ini aku mengambil mapel peminatan matematika, fisika, tik, dan ekonomi. Seru seru susah sih sebenernya... tapi gak papa. Itu aja deh perkenalan singkat dari aku. Nice to meet you!</p></div>
+        </div>
+
+        <div class="row">
+            <div id="ig" class="box">INSTAGRAM<br><p style="font-weight:normal; font-size:14px;">@claudysline_</p></div>
+            <div id="hobi" class="box">HOBBY<br><p style="font-weight:normal; font-size:14px;">Belajar, nonton film.</p></div>
+            <div id="games" class="box">GAMES<br><p style="font-weight:normal; font-size:14px;">Roblox.</p></div>
+        </div>
+
+    </div>
+</body>
+</html>
